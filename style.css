@@ -1,0 +1,47 @@
+* {
+	box-sizing: border-box;
+}
+
+html, body {
+	height:100%;
+	margin:0;
+
+}
+
+
+/*header */
+/*header{
+	height: 10%;
+	border: 2px solid blue;
+}*/
+
+/* container (side + main) */
+.container{
+	display:flex;
+	height: 90%;
+	border: 2px solid black;
+	width: 100%; 
+}
+
+/* style the width of the main - 70%, and border */
+/* aside the width of the side - 30%  and border */
+
+main{
+	width: 50%;
+	border: 1px solid black; 
+}
+
+aside{
+	width: 5%;
+	border: 1px solid black;
+}
+
+div{
+	width:45%;
+	border:1px solid black;
+}
+
+footer{
+	height: 10%;
+	border: 2px solid blue;
+}
